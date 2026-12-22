@@ -1,0 +1,51 @@
+A Low-Cost DIY Schlieren Imaging: 8 Rocket Nozzle Geometries (CO₂ Cold-Flow Study)
+
+An open-source, low-cost single-mirror Schlieren imaging setup built to visualize how 6 different 3D-printed rocket nozzle geometries interact with the surrounding air under controlled CO₂ cold-flow exhaust.
+
+The 6 nozzles being used are: 
+
+- Conical Rocket Nozzle (15° Angle)
+- Linear Aerospike
+- Toroidal Aerospike
+- Rao Bell Nozzle
+- Dual-Bell Nozzle
+- Custom Nozzle (Combination of a Conical Nozzle with a mirror image on the bottom)
+
+The CAD files are attached below so you can also try. 
+
+So to explain how Schlieren Imaging works the 2 following videos explain it very well:
+
+- 'https://www.youtube.com/watch?v=GCloRHSyaGU' by All Things Physics
+- 'https://www.youtube.com/watch?v=4tgOyU34D44' by Veritasium
+
+Materials (main materials) 
+
+- Concave mirror
+- Tape
+- Camera (I used a digital camera)
+- Small wire (I used a thin aluminum wire)
+- Coloured Filter Tape 
+- CO2 Cartridges, (I started off with small ones but ended up getting a bigger one with a valve)
+- Bike tyre inflator header
+- Things to get the right distances, positions, etc
+
+Process
+
+As to what I did as a walkthrough, I basically just re-built what the video had done for the Schlieren Imaging system. 
+
+For the Rocket Nozzles, I took 6 of the most common Rocket Nozzles, and then on the last one I made my own one. 
+
+- After printing all 6 Nozzles on my 3D Printer, they were all really bumpy
+- To get a smoother surface, I made the Nozzles a lot bigger and changed the orientation, that way with the camera we coulde see it even better
+- Halfway through I realized I could only see what came out which is the main goal but then I ended up printing Half and stuck a clear plastic plane on top
+- So then I could see the flow inside Rocket Nozzle, but then as a I did it I realized that it just ended up making a shadow
+- So I went back and printed the rest 
+- I then Custom fitted the rocket nozzles to my CO₂ canister's mouth piece and began the experiment
+
+Since I couldn't really quantify the experiment it was more of a qualitative review, in which we had decided the best one. After scheduling a call with professor Dr. Vetriselvan we both agreed that the Rao Bell Curve was the best. 
+
+In conclusion, the purpose of this investigation was not only to find the best Rocket Nozzle as a visual review though my Schlieren optical imaging system but to actually inspire further investigation in this subject matter, so others can experiment and find even better rocket nozzles. 
+
+
+
+
